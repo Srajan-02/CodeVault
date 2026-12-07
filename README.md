@@ -107,6 +107,7 @@ Keep improving.
 | [0678-valid-parenthesis-string](https://github.com/Srajan-02/CodeVault/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Srajan-02/CodeVault/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Srajan-02/CodeVault/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srajan-02/CodeVault/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Srajan-02/CodeVault/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Srajan-02/CodeVault/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Srajan-02/CodeVault/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -120,6 +121,7 @@ Keep improving.
 | [0678-valid-parenthesis-string](https://github.com/Srajan-02/CodeVault/tree/master/0678-valid-parenthesis-string) |
 | [1140-stone-game-ii](https://github.com/Srajan-02/CodeVault/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/Srajan-02/CodeVault/tree/master/1510-stone-game-iv) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srajan-02/CodeVault/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Srajan-02/CodeVault/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Srajan-02/CodeVault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Array
@@ -196,6 +198,7 @@ Keep improving.
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Srajan-02/CodeVault/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1386-cinema-seat-allocation](https://github.com/Srajan-02/CodeVault/tree/master/1386-cinema-seat-allocation) |
 | [2029-stone-game-ix](https://github.com/Srajan-02/CodeVault/tree/master/2029-stone-game-ix) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Srajan-02/CodeVault/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Srajan-02/CodeVault/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Srajan-02/CodeVault/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Srajan-02/CodeVault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
